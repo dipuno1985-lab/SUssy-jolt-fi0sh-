@@ -1,3 +1,3 @@
 # iPa-instal open 
-https://www.icloud.com/shortcuts/f4939fea8a1e40acb95d0ae3e067c39
+https://www.icloud.com/shortcuts/76e51182e2cd4494a61ea3b25f635f78
 ![Cover Banner](./banner.png)
